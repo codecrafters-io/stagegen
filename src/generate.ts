@@ -7,7 +7,6 @@ export async function llmJSON<T = any>(
 ): Promise<T> {
   const resp = await client.chat.completions.create({
     model,
-    temperature: 1,
     response_format: { type: "json_object" },
     messages: [
       { role: "system", content: "Return ONLY valid JSON." },
@@ -20,7 +19,6 @@ export async function llmJSON<T = any>(
 export async function llmCode(model: string, prompt: string): Promise<string> {
   const resp = await client.chat.completions.create({
     model,
-    temperature: 1,
     messages: [
       {
         role: "system",
@@ -77,7 +75,6 @@ export async function generateSolutionCode(
 
   const resp = await client.chat.completions.create({
     model,
-    temperature: 1,
     messages: [
       {
         role: "system",
@@ -286,7 +283,6 @@ export async function generateHints(args: GenerateInput): Promise<Hint[]> {
 
   const resp = await client.chat.completions.create({
     model,
-    temperature: 1,
     response_format: { type: "json_object" },
     messages: [
       {

@@ -6,7 +6,7 @@ export type GenInputs = {
   stageFolderKind: "base" | "localized"; // stage_descriptions/base-<id> or stage_descriptions/<id>
   referenceLangs: Language[]; // e.g. ["python", "go", "rust"]
   targetLangs: Language[]; // e.g. ["javascript", "typescript", "zig", ...]
-  model: string; // e.g. gpt-5 or o3
+  model: string; // e.g. gpt-6.2-sol
   challengeSlug: string; // e.g. build-your-own-redis or build-your-own-shell
 };
 

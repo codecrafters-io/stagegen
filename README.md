@@ -79,7 +79,7 @@ DRY_RUN=1 bun run src/index.ts \
 --stage-kind <base|localized>    default: base
 --targets <csv>                  example: javascript,go,python
 --refs <csv>                     default: python,rust,go
---model <name>                   default: gpt-5
+--model <name>                   default: gpt-6.2-sol
 --lang-concurrency <n>           default: 4
 --task-concurrency <n>           default: 2
 ```
