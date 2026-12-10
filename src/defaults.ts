@@ -1,6 +1,6 @@
 import path from "node:path";
 
-export const DEFAULT_MODEL = (process.env.LLM_STAGE_MODEL as string) || "gpt-5";
+export const DEFAULT_MODEL = (process.env.LLM_STAGE_MODEL as string) || "gpt-6.2-sol";
 
 export const DEFAULT_PROJECT_ROOT =
   process.env.STAGEGEN_PROJECT_ROOT || process.cwd();
